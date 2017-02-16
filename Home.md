@@ -2,7 +2,7 @@
 ## Device Addresses
 Devices will be accessed using the HTTP protocol. They may be named devices (i.e., have a dns name or a name resolvable using the system resolver(8) libraries, or using a dotted IPv4 or IPv6 address. 
 ##URL Format
-Each device will use a descriptive URL. For example to obtain temperature from a temperature sensor, the URL might look like  “{device_address}/sensor/temp”. A writable unit might look like “device_address}/device/lights?cmd=on”. By using a consistent format, upstream services do not need to determine the minutia of obtaining or setting device information.
+Each device will use a descriptive URL. For example to obtain temperature from a temperature sensor, the URL might look like  “{device_address}/sensor/temp”. A writable unit might look like “{device_address}/device/lights?cmd=on”. By using a consistent format, upstream services do not need to determine the minutia of obtaining or setting device information.
 ##Data format
 ###Data Return Format
 Each device will return data in Javascript Object Notation (JSON) format. This allows multiple languages the ability to parse this data and return it in native format. 
