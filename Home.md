@@ -1,4 +1,3 @@
-Welcome to the IoT wiki!
 # Basic IoT Strategy
 ## Device Addresses
 Devices will be accessed using the HTTP protocol. They may be named devices (i.e., have a dns name or a name resolvable using the system resolver(8) libraries, or using a dotted IPv4 or IPv6 address. 
@@ -8,8 +7,7 @@ Each device will use a descriptive URL. For example to obtain temperature from a
 ###Data Return Format
 Each device will return data in Javascript Object Notation (JSON) format. This allows multiple languages the ability to parse this data and return it in native format. 
 Example
-	{"tf": 69, "h": 19.0, "status": "ok", "tc": 21.0, "time": 1487182143}
-
+```	{"time":1487214065,"temperature":69.8,"units":"f","status":"ok","humidity":19} ```
 ###Time values
 Unless otherwise needed, times will be represented as UNIX epoch seconds. This may be an integer or a float. Some implementations such as Javascript require milliseconds which is a trivial matter to multiply by 1000. 
 ##Status Values
